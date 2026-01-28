@@ -48,7 +48,7 @@ The server acts as a controlled bridge between HTTP requests and the underlying 
 ### 1) Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/web-file-explorer.git
+git clone https://github.com/dixon-codes/web-file-explorer.git
 cd web-file-explorer
 ```
 
@@ -67,7 +67,7 @@ node server.js
 ### 4) Open in browser
 
 ```text
-http://localhost:3000/explore
+http://localhost:3000/files
 ```
 
 ---
